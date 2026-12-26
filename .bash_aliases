@@ -224,13 +224,13 @@ if [ "$HOSTNAME" = "pop-os" ] && [ "$username" = "ezra" ]; then
   alias prusaslicer='flatpak run com.prusa3d.PrusaSlicer'
   alias prusa_slicer=prusaslicer
   alias prusa-slicer=prusaslicer
-  alias godot4='/usr/local/sbin/Godot_v4.7.2-stable_linux.x86_64 &'
+  alias godot4='/usr/local/sbin/Godot_v4.8-stable_linux.x86_64 &'
 fi
 if [ "$HOSTNAME" = "egod-XPS" ] && [ "$username" = "egodfrey" ]; then
   alias prusaslicer='flatpak run com.prusa3d.PrusaSlicer'
   alias prusa_slicer=prusaslicer
   alias prusa-slicer=prusaslicer
-  alias godot4='/usr/local/sbin/Godot_v4.7.2-stable_linux.x86_64 &'
+  alias godot4='/usr/local/sbin/Godot_v4.8-stable_linux.x86_64 &'
 fi
 alias fts='find /mnt/NAS/video/  -iname *.ts'
 
